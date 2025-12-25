@@ -1,0 +1,34 @@
+# depslib dependency file v1.0
+1766244340 source:d:\telkom\smes 3\strukdat\tubes\tubes\main.cpp
+	<iostream>
+	"tubes.h"
+
+1766247451 d:\telkom\smes 3\strukdat\tubes\tubes\tubes.h
+	<iostream>
+
+1766529156 source:d:\project codeblock\tubes\main.cpp
+	<iostream>
+	"tubes.h"
+
+1766594345 d:\project codeblock\tubes\tubes.h
+	<iostream>
+	<string>
+
+1766594862 source:d:\project codeblock\tubes\tubes.cpp
+	"tubes.h"
+	<iostream>
+	<string>
+
+1766605790 source:c:\users\lenovo\downloads\c++\tubes_jihanadzkiya\bismillah\tubes\main.cpp
+	<iostream>
+	"tubes.h"
+
+1766626050 c:\users\lenovo\downloads\c++\tubes_jihanadzkiya\bismillah\tubes\tubes.h
+	<iostream>
+	<string>
+
+1766610648 source:c:\users\lenovo\downloads\c++\tubes_jihanadzkiya\bismillah\tubes\tubes.cpp
+	"tubes.h"
+	<iostream>
+	<string>
+
